@@ -20,7 +20,7 @@ for stock, price in stock_prices.items():
 
 # Step 3: Get number of stocks
 n = int(input("\nHow many stocks do you own? "))
-
+print("enter your stock name in uppercase(capital letter)")
 # Step 4: Get stock details
 for i in range(n):
 
