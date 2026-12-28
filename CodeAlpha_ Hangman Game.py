@@ -1,6 +1,6 @@
 import random
 # Predefined list of words
-words = ["algorithm", "flow chat", "Code", "psedo code", "Debugging"]
+words = ["algorithm", "flow chart", "Code", "psedo code", "debugging"]
 # Randomly choose a word
 word_to_guess = random.choice(words)
 guessed_letters = []
